@@ -1,0 +1,32 @@
+# ~/.config/.gitignore
+# Track only the folders listed below. Everything else apps write here stays out.
+
+# 1. Ignore everything
+*
+
+# 2. Keep this file itself
+!.gitignore
+
+# 3. zsh
+!zsh/
+!zsh/**
+
+# 4. vim
+!vim/
+!vim/**
+
+# 5. git
+!git/
+!git/**
+
+# 6. Data that can land inside those folders but isn't config
+#    (must come after the ! lines, since the last match wins)
+# zsh history and completion cache when ZDOTDIR points here
+zsh/.zsh_history
+zsh/.zcompdump*
+# vim swap, backup and undo files
+vim/**/*.swp
+vim/**/*~
+vim/undo/
+# macOS folder metadata
+.DS_Store

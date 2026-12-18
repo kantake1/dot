@@ -1,0 +1,52 @@
+" Load Vim's build-in defaults. Check for :e $VIMRUNTIME/defaults.vim
+unlet! skip_defaults_vim
+runtime! defaults.vim
+
+" Core
+set encoding=utf-8
+set hidden
+set clipboard=unnamed
+set ttimeoutlen=10
+set noswapfile
+" Save undo history to files
+set undofile
+set undodir=~/.vim/undodir
+if !isdirectory(expand('~/.vim/undodir'))
+    call mkdir(expand('~/.vim/undodir'), 'p')
+endif
+
+" UI
+set number
+set relativenumber
+" Always show the status line
+set laststatus=2
+
+" Search
+set hlsearch
+set ignorecase
+set smartcase
+
+" Indentation
+set expandtab
+set shiftwidth=4
+set softtabstop=4
+set autoindent
+
+" Keymaps
+let mapleader = " "
+" Save current file
+nnoremap <leader>w :write<CR>
+" Clear search highlights
+nnoremap <leader>h :nohlsearch<CR>
+" File search with :find
+set path=.,**
+set wildignore+=*/.git/*,*/vendor/*,*/node_modules/*,*/__pycache__/*,*.class,*.o
+set wildoptions=pum
+nnoremap <leader>f :find<Space>
+" Open file browser :Explore
+nnoremap <leader>e :Explore<CR>
+
+
+
+
+

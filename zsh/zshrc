@@ -1,0 +1,24 @@
+export EDITOR="vim"
+export CLICOLOR=1
+export LSCOLORS="Gxfxcxdxbxegedabagacad"
+
+bindkey -v
+KEYTIMEOUT=1
+
+HISTSIZE=10000
+SAVEHIST=10000
+setopt SHARE_HISTORY
+setopt HIST_IGNORE_ALL_DUPS
+setopt HIST_IGNORE_SPACE
+
+# Read definition for autocomplete with those installed using homebrew
+FPATH="$(brew --prefix)/share/zsh/site-functions:${FPATH}"
+autoload -Uz compinit && compinit
+# Autocomplete both upper and lower case
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
+
+alias e='vim'
+alias ll='ls -lAh'
+
+
+
