@@ -1,6 +1,7 @@
 export EDITOR="vim"
 export CLICOLOR=1
 export LSCOLORS="Gxfxcxdxbxegedabagacad"
+export HOMEBREW_BUNDLE_FILE="$HOME/.config/homebrew/Brewfile"
 
 bindkey -v
 KEYTIMEOUT=1
@@ -24,5 +25,11 @@ mkcd() {
     mkdir $1 && cd $1
 }
 
-
+brew() {
+    command brew "$@" || return
+    case "$1" in
+        install|uninstall|remove|rm|tap|untap|reinstall)
+            command brew bundle dump --force --quiet ;;
+    esac
+}
 

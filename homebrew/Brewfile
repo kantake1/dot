@@ -1,0 +1,39 @@
+# Container runtimes on MacOS (and Linux) with minimal setup
+brew "colima"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Isolated development environments using Docker
+brew "docker-compose"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Tools for building Android applications
+cask "android-studio"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
+# 3D creation suite
+cask "blender"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
+cask "claude-code"
+# Web browser
+cask "firefox"
+# Native desktop AI assistant from Google
+cask "google-gemini"
+# Word processor
+cask "microsoft-word"
+# Music streaming service
+cask "spotify"
+# Email client
+cask "tuta-mail"
+# Open-source code editor
+cask "visual-studio-code"
+# Video communication and virtual meeting platform
+cask "zoom"
+vscode "bmewburn.vscode-intelephense-client"
+vscode "ms-azuretools.vscode-containers"
+vscode "pkief.material-icon-theme"
+vscode "vscodevim.vim"
+vscode "xdebug.php-debug"
