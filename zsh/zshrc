@@ -17,8 +17,12 @@ autoload -Uz compinit && compinit
 # Autocomplete both upper and lower case
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
 
-alias e='vim'
+alias vi='vim'
 alias ll='ls -lAh'
+
+mkcd() {
+    mkdir $1 && cd $1
+}
 
 
 

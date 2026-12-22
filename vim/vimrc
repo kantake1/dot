@@ -45,6 +45,8 @@ set wildoptions=pum
 nnoremap <leader>f :find<Space>
 " Open file browser :Explore
 nnoremap <leader>e :Explore<CR>
+" Grep search (System)
+nnoremap <leader>g :grep -rnw "" .<Left><Left><Left>
 
 
 
