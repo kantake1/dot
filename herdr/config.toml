@@ -1,0 +1,54 @@
+onboarding = false
+
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[theme.custom]
+accent = "#9a9a9a"
+blue = "#9a9a9a"
+
+[ui]
+pane_scrollbars = false      # hide scrollbars
+pane_outer_borders = false   # no outside frame
+pane_borders = "auto"        # keep dividers between split panes
+pane_gaps = false            # one shared divider line
+
+[keys]
+prefix = "ctrl+b"
+
+# Tabs
+switch_tab   = ["prefix+1..9", "alt+1..9"]
+next_tab     = ["prefix+n", "alt+n"]
+previous_tab = ["prefix+p", "alt+p"]
+new_tab      = ["prefix+c", "alt+c"]
+rename_tab   = ["prefix+shift+t", "alt+shift+t"]
+close_tab    = ["prefix+shift+x", "alt+shift+x"]
+
+# Focus panes
+focus_pane_left     = ["prefix+h", "alt+h"]
+focus_pane_down     = ["prefix+j", "alt+j"]
+focus_pane_up       = ["prefix+k", "alt+k"]
+focus_pane_right    = ["prefix+l", "alt+l"]
+cycle_pane_next     = ["prefix+tab", "alt+tab"]
+cycle_pane_previous = ["prefix+shift+tab", "alt+shift+tab"]
+
+# Swap panes
+swap_pane_left  = ["prefix+shift+h", "alt+shift+h"]
+swap_pane_down  = ["prefix+shift+j", "alt+shift+j"]
+swap_pane_up    = ["prefix+shift+k", "alt+shift+k"]
+swap_pane_right = ["prefix+shift+l", "alt+shift+l"]
+
+# Pane layout
+split_vertical   = ["prefix+v", "alt+v"]
+split_horizontal = ["prefix+minus", "alt+minus"]
+zoom             = ["prefix+z", "alt+z"]
+resize_mode      = ["prefix+r", "alt+r"]
+close_pane       = ["prefix+x", "alt+x"]
+
+# Sidebar and navigation
+toggle_sidebar   = ["prefix+b", "alt+b"]
+workspace_picker = ["prefix+w", "alt+w"]
+goto             = ["prefix+g", "alt+g"]
+new_workspace    = ["prefix+shift+n", "alt+shift+n"]
+settings         = ["prefix+s", "alt+s"]

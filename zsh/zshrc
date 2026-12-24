@@ -18,6 +18,13 @@ autoload -Uz compinit && compinit
 # Autocomplete both upper and lower case
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
 
+# Shell prompt
+autoload -Uz vcs_info
+precmd() { vcs_info }
+zstyle ':vcs_info:git:*' formats ' (%b)'
+setopt PROMPT_SUBST
+PROMPT='%F{blue}%1~%f%F{yellow}${vcs_info_msg_0_}%f %# '
+
 alias vi='vim'
 alias ll='ls -lAh'
 

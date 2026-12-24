@@ -7,6 +7,9 @@
 # Keep this file itself
 !.gitignore
 
+# README
+!README.md
+
 # Zsh
 !zsh/
 !zsh/**
@@ -22,6 +25,14 @@
 # Homebrew
 !homebrew/
 !homebrew/**
+
+# Kitty
+!kitty/
+!kitty/**
+
+# Herdr
+!herdr/
+!herdr/config.toml
 
 # Data that can land inside those folders but isn't config
 # (must come after the ! lines, since the last match wins)
