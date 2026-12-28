@@ -1,9 +1,3 @@
-
-- defaults write -g KeyRepeat -int 2
-- defaults write -g InitialKeyRepeat -int 15
-- defaults write -g NSConvolutionOverride1 -float 1
-- defaults write -g ApplePressAndHoldEnabled -bool false
-
 # Config
 
 The contents of `~/.config` on my Macs. The repo is named `dot`, so clone it into a folder named `.config`.
