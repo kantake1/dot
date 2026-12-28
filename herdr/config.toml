@@ -39,6 +39,12 @@ swap_pane_down  = ["prefix+shift+j", "alt+shift+j"]
 swap_pane_up    = ["prefix+shift+k", "alt+shift+k"]
 swap_pane_right = ["prefix+shift+l", "alt+shift+l"]
 
+# Change pane size
+resize_pane_left  = "ctrl+alt+h"
+resize_pane_down  = "ctrl+alt+j"
+resize_pane_up    = "ctrl+alt+k"
+resize_pane_right = "ctrl+alt+l"
+
 # Pane layout
 split_vertical   = ["prefix+v", "alt+v"]
 split_horizontal = ["prefix+minus", "alt+minus"]
@@ -52,3 +58,6 @@ workspace_picker = ["prefix+w", "alt+w"]
 goto             = ["prefix+g", "alt+g"]
 new_workspace    = ["prefix+shift+n", "alt+shift+n"]
 settings         = ["prefix+s", "alt+s"]
+
+# Copy mode
+copy_mode = ["prefix+[","alt+o"]

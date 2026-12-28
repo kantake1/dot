@@ -32,6 +32,12 @@ set shiftwidth=4
 set softtabstop=4
 set autoindent
 
+" Cursor shape   
+let &t_SI = "\e[6 q"          " insert: steady bar |
+let &t_SR = "\e[4 q"          " replace: steady underline
+let &t_EI = "\e[2 q"          " normal: steady block
+set ttimeout ttimeoutlen=50   " return to block quickly after Esc
+
 " Keymaps
 let mapleader = " "
 " Save current file
@@ -48,7 +54,11 @@ nnoremap <leader>e :Explore<CR>
 " Grep search (System)
 nnoremap <leader>g :grep -rnw "" .<Left><Left><Left>
 
-
+" Compile&run codes
+augroup run_code
+    autocmd!
+    autocmd FileType python nnoremap <buffer> <leader>r :w !python3<CR>
+    autocmd FileType cpp nnoremap <buffer> <leader>r :w<CR>:!clang++ -std=c++20 -wall   
 
 
 

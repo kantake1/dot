@@ -3,8 +3,22 @@ export CLICOLOR=1
 export LSCOLORS="Gxfxcxdxbxegedabagacad"
 export HOMEBREW_BUNDLE_FILE="$HOME/.config/homebrew/Brewfile"
 
+# --- Cursor shape in vi mode ---
 bindkey -v
 KEYTIMEOUT=1
+KEYTIMEOUT=1                             # wait 10 ms after Esc
+zle-keymap-select() {                    # runs on every mode change
+  if [[ $KEYMAP == vicmd ]]; then
+    printf '\e[2 q'                      # normal: block
+  else
+    printf '\e[6 q'                      # insert: bar
+  fi
+}
+zle-line-init()   { printf '\e[6 q' }    # new prompt starts in insert: bar
+zle-line-finish() { printf '\e[2 q' }    # block before a command runs
+zle -N zle-keymap-select
+zle -N zle-line-init
+zle -N zle-line-finish
 
 HISTSIZE=10000
 SAVEHIST=10000
@@ -27,7 +41,10 @@ PROMPT='%F{blue}%1~%f%F{yellow}${vcs_info_msg_0_}%f %# '
 
 alias vi='vim'
 alias ll='ls -lAh'
+alias e="vi -c 'call feedkeys(g:mapleader . \"e\")'"
 
+
+# Commands
 mkcd() {
     mkdir $1 && cd $1
 }
@@ -39,4 +56,6 @@ brew() {
             command brew bundle dump --force --quiet ;;
     esac
 }
+
+
 
