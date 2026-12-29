@@ -13,6 +13,7 @@ pane_scrollbars = false      # hide scrollbars
 pane_outer_borders = false   # no outside frame
 pane_borders = "auto"        # keep dividers between split panes
 pane_gaps = false            # one shared divider line
+sidebar_collapsed_mode = "hidden"
 
 [keys]
 prefix = "ctrl+b"

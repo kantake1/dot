@@ -10,8 +10,6 @@ brew "fzf"
 brew "herdr"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
-# Terminal interface for Antigravity agents
-cask "antigravity-cli"
 # 3D creation suite
 cask "blender"
 # Anthropic's official Claude AI desktop app
